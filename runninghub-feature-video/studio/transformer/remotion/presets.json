@@ -1,0 +1,90 @@
+{
+  "skate": {
+    "name": "滑板",
+    "image": "plaza",
+    "text": "换个地方玩滑板",
+    "start": 132,
+    "hit": 186,
+    "end": 222,
+    "x": 79.5,
+    "bottom": 910,
+    "shape": "长条"
+  },
+  "drag": {
+    "name": "换装",
+    "image": "outfit",
+    "text": "给人物换件衣服吧",
+    "start": 387,
+    "hit": 492,
+    "end": 518,
+    "x": 106.5,
+    "bottom": 988,
+    "shape": "拖入"
+  },
+  "ribbon": {
+    "name": "穿越",
+    "image": "sky",
+    "text": "让女主穿越时空",
+    "start": 543,
+    "hit": 620,
+    "end": 650,
+    "x": 79.5,
+    "bottom": 582,
+    "shape": "长条"
+  },
+  "relay": {
+    "name": "换人",
+    "image": "boy",
+    "text": "换成这位男生",
+    "start": 650,
+    "hit": 708,
+    "end": 802,
+    "x": 1113.5,
+    "bottom": 994,
+    "shape": "短拖入"
+  },
+  "style": {
+    "name": "画风",
+    "image": "drawing",
+    "text": "让画面换个风格吧",
+    "start": 726,
+    "hit": 770,
+    "end": 802,
+    "x": 1113.5,
+    "bottom": 994,
+    "shape": "同框续句"
+  },
+  "dance": {
+    "name": "圣诞",
+    "image": "xmas",
+    "text": "把舞池搬到圣诞夜",
+    "start": 970,
+    "hit": 1051,
+    "end": 1079,
+    "x": 1089.5,
+    "bottom": 307,
+    "shape": "长条"
+  },
+  "float": {
+    "name": "星空",
+    "image": "star",
+    "text": "让她游进星空",
+    "start": 1196,
+    "hit": 1252,
+    "end": 1284,
+    "x": 1139.5,
+    "bottom": 988,
+    "shape": "长条"
+  },
+  "boss": {
+    "name": "猫爪",
+    "image": "cat",
+    "text": "该让最终boss出场了。",
+    "start": 1380,
+    "hit": 1468,
+    "end": 1509,
+    "x": 106.5,
+    "bottom": 988,
+    "shape": "拖入"
+  }
+}

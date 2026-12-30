@@ -1,0 +1,11 @@
+{
+  "file": "demo/ref.jpg",
+  "result": "demo/vinyl.mp4",
+  "from": [0.25, 0.42],
+  "slot": [0.70, 0.42],
+  "button": [0.70, 0.67],
+  "accent": "#d5fa3a",
+  "label": "生成",
+  "travel": 0.85,
+  "resultSeconds": 1.8
+}

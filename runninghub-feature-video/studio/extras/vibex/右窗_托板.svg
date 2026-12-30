@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1406" height="832.875" viewBox="0 0 1406 832.875">
+ <defs><filter id="shadow" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="6.5" stdDeviation="8" flood-color="#474f59" flood-opacity=".17"/></filter>
+ <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="722.875" y2="804.875"><stop stop-color="white" stop-opacity=".61"/><stop offset="1" stop-color="#e7ecf0" stop-opacity=".52"/></linearGradient>
+ <linearGradient id="lip" x2="0" y2="1"><stop stop-color="white" stop-opacity=".22"/><stop offset="1" stop-color="white" stop-opacity=".86"/></linearGradient>
+ <clipPath id="edge"><rect x="38" y="45" width="1330" height="758.875" rx="25"/></clipPath></defs>
+ <rect x="37" y="44" width="1332" height="760.875" rx="26" fill="#fcfdfe" fill-opacity=".92" filter="url(#shadow)"/>
+ <rect x="37" y="44" width="1332" height="760.875" rx="26" fill="url(#body)" stroke="#b5bfcc" stroke-opacity=".36" stroke-width=".9"/>
+ <rect clip-path="url(#edge)" x="37" y="794.975" width="1332" height="8.8" fill="url(#lip)"/>
+ <rect x="38.9" y="45.9" width="1328.2" height="757.075" rx="24.1" stroke="white" stroke-opacity=".87" stroke-width=".95" fill="none"/></svg>

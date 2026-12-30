@@ -1,0 +1,10 @@
+{
+  "prompt": "把陶瓷杯换到海边，保留原有釉色",
+  "model": "",
+  "accent": "#EB4E94",
+  "typingStartSeconds": 0.15,
+  "typingEndSeconds": 1.3,
+  "sendSeconds": 1.78,
+  "pushPercent": 5,
+  "slidePixels": 16
+}

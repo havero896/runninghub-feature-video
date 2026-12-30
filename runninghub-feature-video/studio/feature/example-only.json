@@ -1,0 +1,38 @@
+{
+  "fps": 48,
+  "accent": "#00eeff",
+  "logo": "extras/motion08/brand.svg",
+  "screens": [],
+  "clip": {
+    "seconds": 5,
+    "file": "extras/motion08/0007.mp4",
+    "tag": "角色效果演示",
+    "panel": {
+      "in": 1.56,
+      "tap": 2.96,
+      "out": 3.48,
+      "x": 1160,
+      "y": 330,
+      "title": "角色设计",
+      "icon": "extras/motion08/smile.svg",
+      "rows": [
+        [
+          "夸张部位",
+          "超大发量"
+        ],
+        [
+          "夸张程度",
+          "极致"
+        ]
+      ],
+      "note": "写实夸张",
+      "action": "生成定妆照"
+    }
+  },
+  "end": {
+    "cards": [],
+    "transition": 0,
+    "seconds": 1.5,
+    "text": ""
+  }
+}

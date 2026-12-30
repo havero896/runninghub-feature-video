@@ -1,0 +1,4 @@
+<svg width="853" height="110" viewBox="0 0 853 110" xmlns="http://www.w3.org/2000/svg"><title>Transformer · compact 742 · base</title><defs><linearGradient id="tint" gradientUnits="userSpaceOnUse" x1="45.196676217375" y1="-96.92458493219056" x2="696.8033237826251" y2="206.92458493219056"><stop offset="0" stop-color="#151313" stop-opacity="0.74"/><stop offset="0.65" stop-color="#111212" stop-opacity="0.51"/><stop offset="1" stop-color="#141415" stop-opacity="0.68"/></linearGradient></defs>
+<g id="glass"><rect width="742" height="110" rx="55" fill="url(#tint)"/>
+<rect x="0.9" y="0.9" width="740.2" height="108.2" rx="54.1" fill="none" stroke="#fff" stroke-opacity="0.26" stroke-width="1.8"/>
+<path d="M55 2H687" stroke="#fff" stroke-opacity=".13" stroke-width="2" stroke-linecap="round"/></g></svg>

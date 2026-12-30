@@ -1,0 +1,48 @@
+{
+  "server": "rhTV",
+  "url": "https://www.runninghub.cn/canvas-api/v1/mcp",
+  "image": {
+    "name": "悠船-v8.2-极速",
+    "alias": "MJ",
+    "count": 4,
+    "params": {
+      "aspectRatio": "16:9",
+      "hd": false
+    },
+    "models": {
+      "TEXT_IMAGE": "youchuan-text-to-image-v8.2-turbo"
+    },
+    "promptSkill": "midjourney-v9-cinematic-prompts",
+    "promptLanguage": "en",
+    "allowImageInput": false
+  },
+  "repair": {
+    "name": "全能图片V3",
+    "alias": "banana3",
+    "count": 4,
+    "params": {
+      "aspectRatio": "16:9",
+      "resolution": "2K",
+      "outputFormat": "png",
+      "background": "auto",
+      "thinkingLevel": "high"
+    },
+    "models": {
+      "IMAGE_IMAGE": "image-image-google-nano-banana-3-edit"
+    },
+    "purpose": "anatomy_repair",
+    "source": "selected_mj_only"
+  },
+  "video": {
+    "name": "HappyWan",
+    "tier": "Standard",
+    "count": 2,
+    "params": {
+      "resolution": "1080p"
+    },
+    "models": {
+      "TEXT_VIDEO": "text-video-alibaba-happywan-standard",
+      "MULTIMODAL_VIDEO": "multimodal-video-alibaba-happywan-standard-reference"
+    }
+  }
+}

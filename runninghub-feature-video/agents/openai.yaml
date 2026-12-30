@@ -1,0 +1,4 @@
+interface:
+  display_name: "RunningHub 创新应用 · AI 产品宣传片 V2"
+  short_description: "用剧情讲清产品功能，支持画布生成、界面还原、动效检查和自主返修"
+  default_prompt: "用 $runninghub-feature-video 看这个 RunningHub 创新应用和现有素材，沿用项目的协作模式推荐开场，未指定时用关键决策，写提示词前先让我选重要的拍法。"

@@ -1,0 +1,11 @@
+{
+  "preset": "drag",
+  "background": "demo/vinyl.mp4",
+  "image": "demo/ref.jpg",
+  "text": "把舞台换成黑胶唱片",
+  "x": 90,
+  "bottom": 1000,
+  "scale": 0.88,
+  "showT": false,
+  "frames": 128
+}

@@ -1,0 +1,42 @@
+{
+  "name": "runninghub-motion-kit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio index.tsx",
+    "still:glass": "remotion still index.tsx GlassDemo out/GlassDemo.png --frame=48",
+    "still:drag": "remotion still index.tsx DragDemo out/DragDemo.png --frame=28",
+    "render:glass": "remotion render index.tsx GlassDemo out/GlassDemo.mp4 --concurrency=2",
+    "render:drag": "remotion render index.tsx DragDemo out/DragDemo.mp4 --concurrency=2",
+    "render": "npm run render:glass && npm run render:drag && npm run render:pair",
+    "render:pair": "remotion render index.tsx PairDemo out/PairDemo.mp4 --concurrency=2",
+    "still:pair": "remotion still index.tsx PairDemo out/PairDemo.png --frame=26",
+    "studio:extras": "remotion studio extras/index.tsx",
+    "render:motion08": "remotion render extras/index.tsx Motion08 out/Motion08.mp4 --concurrency=3",
+    "render:hair": "remotion render extras/index.tsx HairScene out/HairScene.mp4 --concurrency=2",
+    "render:prompt": "remotion render extras/index.tsx VibeXPrompt out/VibeXPrompt.mp4 --concurrency=2",
+    "render:windows": "remotion render extras/index.tsx VibeXPair out/VibeXPair.mp4 --concurrency=2",
+    "still:hair": "remotion still extras/index.tsx HairScene out/HairScene.png --frame=137",
+    "still:ui": "remotion still extras/index.tsx HairUI out/HairUI.png --frame=54 --image-format=png",
+    "still:palette": "remotion still extras/index.tsx VibeXPalette out/VibeXPalette.png",
+    "render:wall": "remotion render extras/index.tsx EightCards out/EightCards.mp4 --concurrency=2",
+    "capture": "node feature/capture.cjs",
+    "prepare:feature": "node feature/prepare.cjs",
+    "still:feature": "remotion still feature/index.jsx Feature",
+    "render:feature": "remotion render feature/index.jsx Feature --concurrency=2",
+    "render:listen": "remotion render feature/listen.jsx Listen --concurrency=2",
+    "prepare:promo": "node promo/prepare.cjs",
+    "still:promo": "remotion still promo/index.jsx Promo",
+    "render:promo": "remotion render promo/index.jsx Promo --concurrency=2"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.1"
+  }
+}
